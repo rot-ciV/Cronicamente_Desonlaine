@@ -9,3 +9,7 @@ ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]){
 grid-shelf-view-model:has(a[href^="/shorts/"]){
     display: none;
 }
+
+yt-tab-shape[tab-title="Shorts"] {
+    display: none;
+}
