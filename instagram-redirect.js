@@ -1,4 +1,4 @@
-function redirecionamento(){
+function redirecionamentoReels(){
 
     const endereco = window.location.pathname;
 
@@ -8,4 +8,4 @@ function redirecionamento(){
     }
 }
 
-redirecionamento();
+redirecionamentoReels();

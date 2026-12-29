@@ -1,4 +1,4 @@
-function trocaPagina(){
+function redirecionamentoShorts(){
 
     const paginaAtual = window.location.pathname;
 
@@ -8,4 +8,4 @@ function trocaPagina(){
     }
 }
 
-trocaPagina();
+redirecionamentoShorts();

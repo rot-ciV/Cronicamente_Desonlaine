@@ -1,3 +1,5 @@
+const observadouro = new MutationObserver(observaMudancaPagina);
+
 function apagaBotaoShorts(){
 
     const botoes = document.querySelectorAll('.ytChipShapeChip');
@@ -13,10 +15,9 @@ function apagaBotaoShorts(){
 function observaMudancaPagina(){
 
     apagaBotaoShorts();
-    trocaPagina();
+    redirecionamentoShorts();
 }
 
 apagaBotaoShorts();
 
-const observadouro = new MutationObserver(observaMudancaPagina);
 observadouro.observe(document.body, { childList: true, subtree: true });
