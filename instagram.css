@@ -1,3 +1,8 @@
 a[href = "/reels/"]{
     display: none !important;
 }
+
+article:has(a[href^="/reels/"] video){
+    opacity: 0 !important;
+    pointer-events: none !important;
+}

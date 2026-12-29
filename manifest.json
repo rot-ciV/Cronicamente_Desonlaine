@@ -18,7 +18,8 @@
 
         {
             "matches": ["https://www.instagram.com/*"],
-            "css": ["instagram.css"]
+            "css": ["instagram.css"],
+            "js": ["instagram.js"]
         },
 
         {
