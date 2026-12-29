@@ -10,7 +10,13 @@ function apagaBotaoShorts(){
     }
 }
 
+function observaMudancaPagina(){
+
+    apagaBotaoShorts();
+    trocaPagina();
+}
+
 apagaBotaoShorts();
 
-const observadouro = new MutationObserver(apagaBotaoShorts);
+const observadouro = new MutationObserver(observaMudancaPagina);
 observadouro.observe(document.body, { childList: true, subtree: true });

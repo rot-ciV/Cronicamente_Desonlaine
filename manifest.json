@@ -6,8 +6,25 @@
     "content_scripts": [
         {
             "matches": ["https://www.youtube.com/*"],
-            "js": ["content.js"],
-            "css": ["style.css"]
+            "css": ["youtube.css"],
+            "js": ["youtube.js"]
+        },
+
+        {
+            "matches": ["https://www.youtube.com/*"],
+            "js": ["youtube-redirect.js"],
+            "run_at": "document_start"
+        },
+
+        {
+            "matches": ["https://www.instagram.com/*"],
+            "css": ["instagram.css"]
+        },
+
+        {
+            "matches": ["https://www.instagram.com/*"],
+            "js": ["instagram-redirect.js"],
+            "run_at": "document_start"
         }
     ]
 
