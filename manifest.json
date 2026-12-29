@@ -6,25 +6,25 @@
     "content_scripts": [
         {
             "matches": ["https://www.youtube.com/*"],
-            "css": ["youtube.css"],
-            "js": ["youtube.js"]
+            "css": ["youtube/youtube.css"],
+            "js": ["youtube/youtube.js"]
         },
 
         {
             "matches": ["https://www.youtube.com/*"],
-            "js": ["youtube-redirect.js"],
+            "js": ["youtube/youtube-redirect.js"],
             "run_at": "document_start"
         },
 
         {
             "matches": ["https://www.instagram.com/*"],
-            "css": ["instagram.css"],
-            "js": ["instagram.js"]
+            "css": ["instagram/instagram.css"],
+            "js": ["instagram/instagram.js"]
         },
 
         {
             "matches": ["https://www.instagram.com/*"],
-            "js": ["instagram-redirect.js"],
+            "js": ["instagram/instagram-redirect.js"],
             "run_at": "document_start"
         }
     ]

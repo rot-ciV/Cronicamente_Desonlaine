@@ -1,4 +1,5 @@
 let voltou = false;
+let reel = null;
 const observadouro = new MutationObserver(observaMudancaPagina);
 
 function reelSobreposto(){
@@ -20,7 +21,7 @@ function reelNaTela(){
 
 function observaMudancaPagina(){
 
-    let reel = document.querySelector('[role="dialog"] a[href*="/reel/"]');
+    reel = document.querySelector('[role="dialog"] a[href*="/reel/"]');
     reelNaTela();
     redirecionamentoReels();
     reelSobreposto();
