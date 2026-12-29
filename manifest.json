@@ -3,6 +3,9 @@
     "description": "Extensão para aqueles que não resistem a mais uma scrolada",
     "version": "1.0",
     "manifest_version": 3,
+    "action": {
+        "default_popup": "popup/popup.html"
+    },
     "content_scripts": [
         {
             "matches": ["https://www.youtube.com/*"],
